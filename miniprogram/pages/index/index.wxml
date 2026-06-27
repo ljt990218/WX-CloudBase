@@ -1,0 +1,12 @@
+<view class="page">
+  <button class="primary-button" loading="{{loading}}" disabled="{{loading}}" bindtap="getOpenId">
+    获取 OpenId
+  </button>
+
+  <view class="result">
+    <view class="label">OpenID</view>
+    <view class="value">{{openid || '暂无 OpenID'}}</view>
+  </view>
+
+  <view class="error" wx:if="{{error}}">{{error}}</view>
+</view>
